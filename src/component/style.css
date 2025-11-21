@@ -1,0 +1,52 @@
+.loginPage {
+    background: url('https://png.pngtree.com/background/20240507/original/pngtree-contemporary-authentic-3d-renderings-of-web-login-page-templates-picture-image_8832124.jpg') ;
+    background: linear-gradient(rgba(11,11,11,0.5), rgba(10,10,10,0.5)), url("https://png.pngtree.com/background/20240507/original/pngtree-contemporary-authentic-3d-renderings-of-web-login-page-templates-picture-image_8832124.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 120%;
+}
+.loginForm {
+    background-color: rgba(1,32,93,0.6);
+    color: white;
+    height: 400px;
+   width: 390px;
+   margin-top: 255px;
+   margin-left: 30px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+    border: 2px solid white;
+}
+.log{
+    height: 250px;
+    width: 360px;
+    margin-left: 18px;
+    margin-top: 15px;
+}
+.signUp{
+    padding-top: 70px;
+    display: flex;
+    padding-left: 99px;
+}
+.signup{
+    padding-left: 15px;
+}
+.SignUpForm{
+    background-color: rgba(1,32,93,0.6);
+    color: white;
+    height: 600px;
+   width: 390px;
+   margin-top: 180px;
+   margin-left: 30px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+    border: 2px solid white;
+}
+.SignIn{
+    padding-top: 15rem;
+    padding-left: 5.5rem;
+}
+.signin{
+    padding-left: 5rem;
+}

@@ -1,24 +1,24 @@
-import logo from './logo.svg';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { ToastContainer } from "react-toastify";
 import './App.css';
-
+import Log from './component/Log';
+import Profile from './component/Profile';
+import Reg from './component/Reg';
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+<Routes>
+<Route path="/" element={<Log/>}/>
+
+<Route path="/log" element={<Log />} />
+<Route path="/reg" element={<Reg/>} />
+<Route path="/profile" element={<Profile/>} />
+
+
+</Routes>
+<ToastContainer/>
+</BrowserRouter>
   );
 }
 
