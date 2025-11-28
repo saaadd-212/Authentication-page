@@ -11,9 +11,10 @@ function App() {
 <Routes>
 <Route path="/" element={<Log/>}/>
 
-<Route path="/log" element={<Log />} />
+<Route path="/Authentication-page" element={<Log />} />
 <Route path="/reg" element={<Reg/>} />
 <Route path="/profile" element={<Profile/>} />
+
 
 
 </Routes>

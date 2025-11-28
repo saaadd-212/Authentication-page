@@ -3,6 +3,7 @@ import { doc, setDoc } from "firebase/firestore"
 import { useState } from 'react'
 import { toast } from 'react-toastify'
 import { auth, db } from './firebase'
+import SignInWithGoogle from './signInWithGoogle'
 
 function Reg() {
     const[email,setEmail] = useState('')
@@ -80,9 +81,11 @@ toast.success(error.message, {
         </div>
         </div>
         <div className='SignIn'>
-       <p>Already have an account?</p>
-       <a className='signin' href='/log'>Sign-IN</a>
+       <p className='already'>Already have an account?</p>
+       <a className='signin' href='/Authentication-page'>Sign-IN</a>
+      
     </div>
+     <SignInWithGoogle/>
    </div>
     </div>
     

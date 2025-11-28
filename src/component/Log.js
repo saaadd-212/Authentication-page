@@ -2,6 +2,7 @@ import { signInWithEmailAndPassword } from 'firebase/auth';
 import { useState } from 'react';
 import { toast } from 'react-toastify';
 import { auth } from "./firebase";
+import SignInWithGoogle from './signInWithGoogle';
 import './style.css';
 
 const Log = () => {
@@ -49,9 +50,11 @@ const Log = () => {
           </div>
         </div>
         <div className='signUp'>
-          <p>New User </p>
-          <a className='signup' href='/reg'>SIGN-UP</a>
+          <p className='newUser'>New-User  </p>
+          <a className='signup' href='/reg'>Register-here</a>
+          <SignInWithGoogle/>
         </div>
+        
       </div>
     </div>
   )
